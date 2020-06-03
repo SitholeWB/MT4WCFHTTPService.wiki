@@ -6,7 +6,7 @@ MetaTrader API for using with .NET framework
 # How to use
 
 ## There are steps to setup MtApi
-_Download executable files from release page_ https://github.com/vdemydiuk/mtapi/releases
+_Download executable files from release page_ https://github.com/vdemydiuk/mtapi/releases/tag/MT4-v1.0.40
 1. Install MtApi to program’s folder ( by default “C:\Program Files” ). 
 2. Install MtApi expert into the terminal: 
 > *  **Metatrader 4** \
@@ -30,7 +30,7 @@ It has default values: 8222 (MT4).
 
 6. Add References to MtApi.dll and Newtonsoft.Json.dll into your project in Visual Studio from installed MtApi folder
 ![](https://raw.githubusercontent.com/SitholeWB/MT4WCFHTTPService/master/lib/images/VsAddRef.png)
-7. Enjoy! (see examples for using MtApi [MtApi5TestClient.zip](https://github.com/vdemydiuk/mtapi/releases/download/MT5-v1.0.20/MtApi5TestClient.zip)).
+7. Enjoy! (see examples for using MtApi [TestApiClientUI.zip](https://github.com/vdemydiuk/mtapi/releases/download/MT4-v1.0.40/TestApiClientUI.zip)).
 
 **How to use backtesting (in MetaTrader 4):**
 * Open Strategy tester (Ctrl+R).
